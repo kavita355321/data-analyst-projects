@@ -4,6 +4,17 @@
   "projects": [
     {
       "order": 1,
+      "slug": "london-retail-location-intelligence",
+      "title": "London Retail Location Intelligence",
+      "repository_url": "https://github.com/kavita355321/london-retail-location-intelligence",
+      "live_url": "https://kavita355321.github.io/london-retail-location-intelligence/",
+      "category": "decision-analytics",
+      "status": "complete",
+      "question": "Where should a convenience retailer open its next London store?",
+      "tools": ["Python", "SQL", "SQLite", "JavaScript", "Sensitivity analysis"]
+    },
+    {
+      "order": 2,
       "slug": "blinkit-sales-analytics",
       "title": "Blinkit Sales Analytics",
       "repository_url": "https://github.com/kavita355321/blinkit-sales-analytics",
@@ -13,7 +24,7 @@
       "tools": ["Python", "PostgreSQL", "Power BI", "Pandas", "Pytest"]
     },
     {
-      "order": 2,
+      "order": 3,
       "slug": "global-public-health-equity",
       "title": "Global Public Health Equity",
       "repository_url": "https://github.com/kavita355321/Public-Health-Data-Analysis",
@@ -23,7 +34,7 @@
       "tools": ["Python", "Pandas", "World Bank", "Our World in Data", "Pytest"]
     },
     {
-      "order": 3,
+      "order": 4,
       "slug": "stock-time-series-analysis",
       "title": "Stock Time-Series Analysis",
       "repository_url": "https://github.com/kavita355321/stock-analysis",

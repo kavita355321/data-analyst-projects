@@ -10,6 +10,7 @@ I am seeking graduate and junior opportunities in data analytics, business intel
 
 | Project | Business question | Evidence of work | Main tools |
 |---|---|---|---|
+| [London Retail Location Intelligence](https://github.com/kavita355321/london-retail-location-intelligence) · [Live dashboard](https://kavita355321.github.io/london-retail-location-intelligence/) | Where should a convenience retailer open its next London store? | Combined four official sources, ranked 32 boroughs and stress-tested the recommendation across 5,000 weighting combinations | Python, SQL, SQLite, JavaScript, sensitivity analysis |
 | [Blinkit Sales Analytics](https://github.com/kavita355321/blinkit-sales-analytics) | Which products and outlet characteristics drive retail sales performance? | End-to-end cleaning, KPI analysis, SQL queries, Power BI dashboard and automated tests | Python, PostgreSQL, Power BI, Pandas, Pytest |
 | [Global Public Health Equity](https://github.com/kavita355321/Public-Health-Data-Analysis) | How do vaccination coverage, health expenditure and reported mortality differ across countries and income groups? | Multi-source data validation, country-year analysis, statistical summaries and portfolio-ready visualisations | Python, Pandas, World Bank, OWID, Pytest |
 | [Stock Time-Series Analysis](https://github.com/kavita355321/stock-analysis) | Does an ARIMA forecast improve on a simple naïve baseline? | Chronological validation, baseline comparison, MAE/RMSE evaluation and reproducible outputs | Python, Pandas, Statsmodels, Matplotlib, Pytest |
@@ -22,6 +23,7 @@ I am seeking graduate and junior opportunities in data analytics, business intel
 | SQL and business analysis | KPI design, grouped analysis and stakeholder-focused business questions |
 | Visualisation and BI | Power BI dashboards and explanatory Python charts |
 | Statistical analysis | Distribution summaries, time-series modelling and honest model evaluation |
+| Decision analytics | Weighted scoring, scenario comparison and Monte Carlo rank-stability testing |
 | Reproducibility | Clear repository structure, documented setup, automated tests and saved outputs |
 | Communication | Concise findings, limitations and recommendations written for non-technical readers |
 

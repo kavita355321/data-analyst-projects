@@ -57,5 +57,3 @@ No third-party Python packages are required.
 - [LinkedIn](https://www.linkedin.com/in/kavita6)
 
 ---
-
-New projects are added only after their analysis, documentation and checks are complete.

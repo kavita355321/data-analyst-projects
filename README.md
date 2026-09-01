@@ -1,112 +1,61 @@
-# Data Analytics Portfolio
+# Data Analytics Project Portfolio
 
-This repository is a curated index of my data analytics, business intelligence and data science projects. Each case study follows a structured workflow: defining the business problem, preparing and validating data, analysing it with appropriate tools, communicating findings and documenting limitations.
+[![Portfolio validation](https://github.com/kavita355321/data-analyst-projects/actions/workflows/quality.yml/badge.svg)](https://github.com/kavita355321/data-analyst-projects/actions/workflows/quality.yml)
 
-## Portfolio overview
+A focused collection of reproducible analytics projects demonstrating how I turn raw data into validated analysis, clear visual communication and decision-ready insights.
 
-| Project | Business focus | Main tools | Links |
+I am seeking graduate and junior opportunities in data analytics, business intelligence and insights in the UK. This index includes only completed public work; each project repository contains its own data notes, methodology, results, limitations and reproducibility checks.
+
+## Featured projects
+
+| Project | Business question | Evidence of work | Main tools |
 |---|---|---|---|
-| Public Health Data Analysis | Health-spending and COVID-19 vaccination inequalities across countries | Python, Pandas, scikit-learn, Statsmodels | [Repository](https://github.com/kavita355321/Public-Health-Data-Analysis) |
-| Blinkit Sales Analytics | Product, outlet, sales and customer-rating performance | SQL, Python, Power BI, Excel | [SQL](https://github.com/kavita355321/blinkit-sql-analysis) / [Python](https://github.com/kavita355321/blinkit-python-analysis) / [Power BI](https://github.com/kavita355321/blinkit-powerbi-dashboard) |
-| Stock Price Time-Series Analysis | Trend, seasonality and price forecasting | Python, Pandas, Statsmodels, Matplotlib | [Repository](https://github.com/kavita355321/stock-analysis) |
-| StudentSettle London | Data-informed accommodation, travel and budgeting decisions for international students | React, FastAPI, PostgreSQL, Python | [Live application](https://venerable-faun-9f3991.netlify.app/) |
+| [Blinkit Sales Analytics](https://github.com/kavita355321/blinkit-sales-analytics) | Which products and outlet characteristics drive retail sales performance? | End-to-end cleaning, KPI analysis, SQL queries, Power BI dashboard and automated tests | Python, PostgreSQL, Power BI, Pandas, Pytest |
+| [Global Public Health Equity](https://github.com/kavita355321/Public-Health-Data-Analysis) | How do vaccination coverage, health expenditure and reported mortality differ across countries and income groups? | Multi-source data validation, country-year analysis, statistical summaries and portfolio-ready visualisations | Python, Pandas, World Bank, OWID, Pytest |
+| [Stock Time-Series Analysis](https://github.com/kavita355321/stock-analysis) | Does an ARIMA forecast improve on a simple naïve baseline? | Chronological validation, baseline comparison, MAE/RMSE evaluation and reproducible outputs | Python, Pandas, Statsmodels, Matplotlib, Pytest |
 
-## Case studies
+## Skills demonstrated
 
-### 1. Public Health Data Analysis
-
-**Question:** How do health investment and vaccination outcomes vary across countries, regions and income groups?
-
-**Work completed:**
-
-- Cleaned and combined data from the World Bank and Our World in Data.
-- Explored regional and income-level differences.
-- Developed an equity-focused analytical measure.
-- Modelled vaccination trends and documented limitations.
-
-**Skills demonstrated:** data cleaning, dataset integration, exploratory analysis, statistical modelling, forecasting and evidence-based communication.
-
-[View project](https://github.com/kavita355321/Public-Health-Data-Analysis)
-
-### 2. Blinkit Sales Analytics
-
-**Question:** Which products, outlets and customer factors contribute most strongly to sales performance?
-
-**Work completed:**
-
-- Calculated core KPIs including total sales, average sales, item count and average rating.
-- Used SQL to answer structured business questions.
-- Used Python for cleaning, analysis and visualisation.
-- Built a Power BI dashboard for interactive performance reporting.
-
-**Skills demonstrated:** SQL analysis, Python, KPI design, business intelligence, Power BI and data storytelling.
-
-[SQL analysis](https://github.com/kavita355321/blinkit-sql-analysis) | [Python analysis](https://github.com/kavita355321/blinkit-python-analysis) | [Power BI dashboard](https://github.com/kavita355321/blinkit-powerbi-dashboard)
-
-### 3. Stock Price Time-Series Analysis
-
-**Question:** What patterns exist in historical stock prices, and how effectively can an ARIMA model forecast future values?
-
-**Work completed:**
-
-- Cleaned and prepared time-series data.
-- Examined trends, rolling statistics and stationarity.
-- Performed seasonal decomposition.
-- Built an ARIMA model and evaluated forecasts using MAE and RMSE.
-
-**Skills demonstrated:** time-series analysis, statistical testing, forecasting, model evaluation and visualisation.
-
-[View project](https://github.com/kavita355321/stock-analysis)
-
-### 4. StudentSettle London
-
-**Question:** How can international students compare accommodation, transport and living-cost options more effectively?
-
-**Work completed:**
-
-- Developed an end-to-end decision-support application.
-- Integrated accommodation, budgeting and travel-planning features.
-- Built REST APIs, authentication and database persistence.
-- Implemented 83 automated backend tests and deployed the application.
-
-**Skills demonstrated:** product analytics, full-stack development, data modelling, API development, testing and technical communication.
-
-[Open live application](https://venerable-faun-9f3991.netlify.app/)
-
-## Technical toolkit
-
-| Area | Technologies and methods |
+| Capability | Portfolio evidence |
 |---|---|
-| Analysis | Python, SQL, Excel, Pandas, NumPy, exploratory data analysis |
-| BI and visualisation | Tableau, Power BI, Matplotlib, Seaborn, KPI reporting |
-| Statistics and ML | Regression, classification, clustering, time-series analysis, scikit-learn, Statsmodels |
-| Databases | PostgreSQL, MySQL, SQLite, SQLAlchemy |
-| Engineering | Git, GitHub, FastAPI, Flask, testing, REST APIs |
+| Data preparation | Missing-value checks, type validation, cleaning rules and documented transformations |
+| SQL and business analysis | KPI design, grouped analysis and stakeholder-focused business questions |
+| Visualisation and BI | Power BI dashboards and explanatory Python charts |
+| Statistical analysis | Distribution summaries, time-series modelling and honest model evaluation |
+| Reproducibility | Clear repository structure, documented setup, automated tests and saved outputs |
+| Communication | Concise findings, limitations and recommendations written for non-technical readers |
 
 ## Analytical workflow
 
-1. Define the business problem and intended stakeholder.
+1. Define the decision, stakeholder and success measure.
 2. Source and document the data.
-3. Clean, validate and transform the dataset.
+3. Clean, validate and transform it reproducibly.
 4. Explore patterns and test relevant assumptions.
-5. Analyse the business questions using Python and SQL.
-6. Communicate findings through dashboards and visualisations.
-7. Translate findings into recommendations.
-8. Document limitations and opportunities for further work.
+5. Evaluate results against appropriate comparisons or baselines.
+6. Communicate findings through concise visuals and recommendations.
+7. Document limitations and sensible next steps.
 
-## Portfolio development roadmap
+## Repository contents
 
-- Consolidate the three Blinkit repositories into one end-to-end case study.
-- Build a London Labour Market and Economic Opportunity analysis using official UK data.
-- Add reproducibility checks, data dictionaries and clearer result summaries to existing projects.
-- Publish an interactive portfolio website connecting the complete project collection.
+- `data-projects.json` is a machine-readable catalogue that can later power the data-project section of a portfolio website.
+- `scripts/validate_portfolio.py` validates required fields, project order and public GitHub links.
+- `tests/test_portfolio.py` protects the catalogue from duplicate or incomplete entries.
+- `.github/workflows/quality.yml` runs the validation automatically on GitHub.
+
+## Run the checks
+
+```bash
+python scripts/validate_portfolio.py
+python -m unittest discover -s tests -v
+```
+
+No third-party Python packages are required.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/kavita6)
 - [GitHub](https://github.com/kavita355321)
-- [Email](mailto:kavita355321@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/kavita6)
 
 ---
 
-I am open to graduate and junior opportunities in data analytics, business intelligence, insights and data science in the UK.
+New projects are added only after their analysis, documentation and checks are complete.

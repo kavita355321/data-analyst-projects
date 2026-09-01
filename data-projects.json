@@ -1,0 +1,36 @@
+{
+  "portfolio_owner": "Kavita",
+  "github_profile": "https://github.com/kavita355321",
+  "projects": [
+    {
+      "order": 1,
+      "slug": "blinkit-sales-analytics",
+      "title": "Blinkit Sales Analytics",
+      "repository_url": "https://github.com/kavita355321/blinkit-sales-analytics",
+      "category": "business-intelligence",
+      "status": "complete",
+      "question": "Which products and outlet characteristics drive retail sales performance?",
+      "tools": ["Python", "PostgreSQL", "Power BI", "Pandas", "Pytest"]
+    },
+    {
+      "order": 2,
+      "slug": "global-public-health-equity",
+      "title": "Global Public Health Equity",
+      "repository_url": "https://github.com/kavita355321/Public-Health-Data-Analysis",
+      "category": "data-analysis",
+      "status": "complete",
+      "question": "How do vaccination coverage, health expenditure and reported mortality differ across countries and income groups?",
+      "tools": ["Python", "Pandas", "World Bank", "Our World in Data", "Pytest"]
+    },
+    {
+      "order": 3,
+      "slug": "stock-time-series-analysis",
+      "title": "Stock Time-Series Analysis",
+      "repository_url": "https://github.com/kavita355321/stock-analysis",
+      "category": "forecasting",
+      "status": "complete",
+      "question": "Does an ARIMA forecast improve on a simple naive baseline?",
+      "tools": ["Python", "Pandas", "Statsmodels", "Matplotlib", "Pytest"]
+    }
+  ]
+}
